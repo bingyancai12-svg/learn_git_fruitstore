@@ -1,6 +1,6 @@
 inventory = {
     "Apple": {"price": 50, "stock": 100},
-    "Banana": {"price": 20, "stock": 50},
+    "Banana": {"price": 18, "stock": 50},
 }
 
 
