@@ -1,16 +1,21 @@
+# ==========================================
+# 🍎 新鮮水果店 (Fruit Store) - 夏季大促銷
+# ==========================================
+
 inventory = {
-    "Apple": {"price": 50, "stock": 100},
-    "Banana": {"price": 18, "stock": 50},
-    "Mango": {"price": 80, "stock": 30},  # <-- [NEW] 新增芒果
-    "Pineapple": {"price": 65, "stock": 25},  # <-- [NEW] 新增鳳梨
+    "Apple": {"price": 45, "stock": 100},
+    "Banana": {"price": 16, "stock": 50},
+    "Mango": {"price": 72, "stock": 30},
+    "Pineapple": {"price": 58, "stock": 25},
+    "Watermelon": {"price": 120, "stock": 15},  # <-- [NEW] 新增西瓜
 }
 
 
 def list_fruits():
-    print("\n=== 🏝️ 熱帶風情水果店庫存列表 ===")
+    print("\n=== 🍉 夏季清涼大促銷 (全品項 9 折) ===")
     for name, info in inventory.items():
-        print(f"品項: {name:<10} | 價格: ${info['price']:<4} | 庫存: {info['stock']}")
-    print("===================================\n")
+        print(f"品項: {name:<10} | 特價: ${info['price']:<4} | 庫存: {info['stock']}")
+    print("=======================================\n")
 
 
 def add_stock(fruit_name, quantity):
