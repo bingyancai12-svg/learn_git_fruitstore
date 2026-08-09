@@ -95,23 +95,21 @@
 ### Level 3：飛向雲端 — 連線 GitHub (Remote GitHub Integration)
 是時候把我們的本地水果店備份到雲端，為未來的多人共創做準備了！
 
-* **步驟 3.1：在 GitHub 上建立空儲存庫**
-  1. 登入你的 GitHub 網頁。
-  2. 點擊右上角的 **+** -> **New repository**。
-  3. 專案名稱填寫 `learn_git_fruitstore`。
-  4. **注意**：不要勾選 "Add a README file" 或 `.gitignore`（因為我們本地已經有檔案了）。點擊 **Create repository**。
-
-* **步驟 3.2：綁定並推送至 GitHub**
-  在 GitHub 建立完成後，複製畫面上提示的指令，在你的終端機執行：
+* **步驟 3.1：使用 gh CLI 一鍵建立與綁定**
+  既然你有安裝 GitHub 官方的指令列工具 `gh CLI`，我們可以跳過網頁，直接在終端機一秒建立雲端儲存庫並完成綁定！
+  請確保你位於 `learn_git_fruitstore` 目錄下，執行：
   ```bash
-  # 將遠端儲存庫命名為 origin
-  git remote add origin https://github.com/<你的帳號>/learn_git_fruitstore.git
-
   # 將目前的 main 分支重新命名確保符合 GitHub 標準
   git branch -M main
 
-  # 第一次推送到 GitHub，並設定預設上游 (-u)
-  git push -u origin main
+  # 透過 gh CLI 建立雲端 Repo、綁定遠端(origin)、並直接把程式 push 上去！
+  gh repo create learn_git_fruitstore --public --source=. --remote=origin --push
+  ```
+
+* **步驟 3.2：雲端見證**
+  上傳完成後，輸入以下指令，直接透過瀏覽器打開你的 GitHub 專案頁面：
+  ```bash
+  gh repo view --web
   ```
   回到 GitHub 網頁重新整理，你就會看到這三個 `.md` 檔和 `fruit_store.py` 都安全抵達雲端囉！
 

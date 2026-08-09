@@ -38,6 +38,8 @@
 | `git push -u origin main` | **第一次上傳並設定預設綁定** | 專案第一次往 GitHub 上傳時使用，以後同一個分支只要簡單敲 `git push` 就會自動往這裡推。 |
 | `git push` | **將本地最新版本推送到雲端** | 在電腦裡 `commit` 完代碼後，下班前或者準備發 Pull Request (PR) 前，把紀錄備份上雲端。 |
 | `git pull origin main` | **下載並合併雲端的最新版本** | 每天早上上工前、或者同事剛在 GitHub 上 Merge 完了他的 PR 後，把最新的程式碼同步回電腦。 |
+| `gh repo create ...` | **透過指令建立 GitHub 儲存庫** | 有安裝 GitHub CLI 時，不用開網頁，直接在終端機建 Repo 並推播！ |
+| `gh repo view --web` | **在瀏覽器打開目前的專案網頁** | 想快速去 GitHub 網站看發布結果或是審查 PR 時非常實用。 |
 
 ---
 
