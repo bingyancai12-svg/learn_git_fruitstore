@@ -65,7 +65,7 @@
 * **步驟 2.1：建立並切換到新功能分支**
   ```bash
   # 建立並切換至新分支 feature/add-tropical-fruits
-  git switch -b feature/add-tropical-fruits
+  git switch -c feature/add-tropical-fruits
   # (如果你的 git 版本較舊，也可以用 git checkout -b feature/add-tropical-fruits)
   ```
 

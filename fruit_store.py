@@ -1,14 +1,16 @@
 inventory = {
     "Apple": {"price": 50, "stock": 100},
     "Banana": {"price": 18, "stock": 50},
+    "Mango": {"price": 80, "stock": 30},  # <-- [NEW] 新增芒果
+    "Pineapple": {"price": 65, "stock": 25},  # <-- [NEW] 新增鳳梨
 }
 
 
 def list_fruits():
-    print("\n=== 🍎 新鮮水果店庫存列表 ===")
+    print("\n=== 🏝️ 熱帶風情水果店庫存列表 ===")
     for name, info in inventory.items():
         print(f"品項: {name:<10} | 價格: ${info['price']:<4} | 庫存: {info['stock']}")
-    print("===============================\n")
+    print("===================================\n")
 
 
 def add_stock(fruit_name, quantity):
@@ -34,5 +36,4 @@ def sell_fruit(fruit_name, quantity):
 
 
 if __name__ == "__main__":
-    # 測試執行顯示列表
     list_fruits()
