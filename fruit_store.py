@@ -3,7 +3,7 @@
 # ==========================================
 
 inventory = {
-    "Apple": {"price": 55, "stock": 100},
+    "Apple": {"price": 58, "stock": 100},
     "Banana": {"price": 16, "stock": 50},
     "Mango": {"price": 72, "stock": 30},
     "Pineapple": {"price": 58, "stock": 25},
